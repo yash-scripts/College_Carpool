@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Car, Calendar, MapPin, Users, Star, Shield, Search, Plus, User, LogOut, Clock, Mail, Map, Navigation } from 'lucide-react';
 
-// Simulated Firebase Auth & Firestore with Demo Data
+// Simulated Firebase Auth & Firestore with Demo 
 const mockFirebase = {
   auth: {
     currentUser: null,
